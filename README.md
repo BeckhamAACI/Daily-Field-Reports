@@ -235,3 +235,4 @@ npm install
 cp .env.example .env.local   # fill in your Supabase URL + anon key
 npm run dev                  # runs at http://localhost:3000
 ```
+trigger deploy
